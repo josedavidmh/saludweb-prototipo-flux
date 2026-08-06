@@ -16,7 +16,7 @@ export type Usuario = {
 const USUARIOS_DEMO: Record<string, { password: string; usuario: Usuario }> = {
   admin: {
     password: "admin123",
-    usuario: { id: "u1", nombre: "Wilson Soto", rol: "administrador", empresa: "IPS Demo" },
+    usuario: { id: "u1", nombre: "Jose David", rol: "administrador", empresa: "IPS Demo" },
   },
   facturador: {
     password: "factura123",
